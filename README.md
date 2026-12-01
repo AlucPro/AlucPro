@@ -24,11 +24,11 @@
 **𝚝𝚑𝚒𝚜 𝚖𝚘𝚗𝚝𝚑 𝚒 𝚋𝚞𝚒𝚕𝚝 𝚠𝚒𝚝𝚑:**
 
 ```txt
-JavaScript       6.5k lines ██████████████░░░░░░░░░░░  56.09 %
-Markdown         5.1k lines ███████████░░░░░░░░░░░░░░  43.80 %
-Shell            13 lines   ░░░░░░░░░░░░░░░░░░░░░░░░░   0.11 %
+JavaScript       6.3k lines █████████████████░░░░░░░░  68.87 %
+Markdown         2.8k lines ████████░░░░░░░░░░░░░░░░░  30.99 %
+Shell            13 lines   ░░░░░░░░░░░░░░░░░░░░░░░░░   0.14 %
 
-shipped          4 active repos · 7 commits · 0 releases
+shipped          4 active repos · 6 commits · 0 releases
 ```
 <!-- RECENTLY:END -->
 
