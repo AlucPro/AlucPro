@@ -24,11 +24,9 @@
 **𝚝𝚑𝚒𝚜 𝚖𝚘𝚗𝚝𝚑 𝚒 𝚋𝚞𝚒𝚕𝚝 𝚠𝚒𝚝𝚑:**
 
 ```txt
-JavaScript       6.3k lines █████████████████░░░░░░░░  68.87 %
-Markdown         2.8k lines ████████░░░░░░░░░░░░░░░░░  30.99 %
-Shell            13 lines   ░░░░░░░░░░░░░░░░░░░░░░░░░   0.14 %
+No GitHub language activity tracked this month.
 
-shipped          4 active repos · 6 commits · 0 releases
+shipped          1 active repo · 0 commits · 0 releases
 ```
 <!-- RECENTLY:END -->
 
