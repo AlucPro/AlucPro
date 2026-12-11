@@ -26,7 +26,7 @@
 ```txt
 No GitHub language activity tracked this month.
 
-shipped          1 active repo · 0 commits · 0 releases
+shipped          0 active repos · 0 commits · 0 releases
 ```
 <!-- RECENTLY:END -->
 
