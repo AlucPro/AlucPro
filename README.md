@@ -24,9 +24,9 @@
 **𝚝𝚑𝚒𝚜 𝚖𝚘𝚗𝚝𝚑 𝚒 𝚋𝚞𝚒𝚕𝚝 𝚠𝚒𝚝𝚑:**
 
 ```txt
-No GitHub language activity tracked this month.
+Markdown         1.3k lines █████████████████████████ 100.00 %
 
-shipped          0 active repos · 0 commits · 0 releases
+shipped          2 active repos · 5 commits · 0 releases
 ```
 <!-- RECENTLY:END -->
 
