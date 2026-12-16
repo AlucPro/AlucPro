@@ -24,9 +24,10 @@
 **𝚝𝚑𝚒𝚜 𝚖𝚘𝚗𝚝𝚑 𝚒 𝚋𝚞𝚒𝚕𝚝 𝚠𝚒𝚝𝚑:**
 
 ```txt
-Markdown         1.3k lines █████████████████████████ 100.00 %
+Markdown         3.1k lines ████████████████████████░  96.01 %
+Shell            130 lines  █░░░░░░░░░░░░░░░░░░░░░░░░   3.99 %
 
-shipped          2 active repos · 5 commits · 0 releases
+shipped          4 active repos · 14 commits · 1 release
 ```
 <!-- RECENTLY:END -->
 
