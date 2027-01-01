@@ -24,14 +24,14 @@
 **𝚝𝚑𝚒𝚜 𝚖𝚘𝚗𝚝𝚑 𝚒 𝚋𝚞𝚒𝚕𝚝 𝚠𝚒𝚝𝚑:**
 
 ```txt
-JavaScript       46.3k lines ████████░░░░░░░░░░░░░░░░░  32.83 %
-Markdown         39.7k lines ███████░░░░░░░░░░░░░░░░░░  28.14 %
-TypeScript       35.3k lines ██████░░░░░░░░░░░░░░░░░░░  25.02 %
-YAML             13.7k lines ██░░░░░░░░░░░░░░░░░░░░░░░   9.72 %
-Python           3.8k lines █░░░░░░░░░░░░░░░░░░░░░░░░   2.67 %
-Shell            2.3k lines ░░░░░░░░░░░░░░░░░░░░░░░░░   1.61 %
+JavaScript       46.7k lines ████████░░░░░░░░░░░░░░░░░  32.51 %
+Markdown         39.7k lines ███████░░░░░░░░░░░░░░░░░░  27.66 %
+TypeScript       37.4k lines ███████░░░░░░░░░░░░░░░░░░  26.07 %
+YAML             13.7k lines ██░░░░░░░░░░░░░░░░░░░░░░░   9.56 %
+Python           3.8k lines █░░░░░░░░░░░░░░░░░░░░░░░░   2.62 %
+Shell            2.3k lines ░░░░░░░░░░░░░░░░░░░░░░░░░   1.59 %
 
-shipped          21 active repos · 191 commits · 6 releases
+shipped          21 active repos · 194 commits · 6 releases
 ```
 <!-- RECENTLY:END -->
 
